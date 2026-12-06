@@ -3,6 +3,7 @@ title: Rocket Ships, Pens and Rabbit Holes
 description: Thoughts about creative writing.
 pubDate: 2026-06-17
 category: Writing Life
+image: /images/uploads/rocket-journal-and-rabbit-burrow.png
 draft: false
 ---
 When I was in elementary school, I wrote a story about traveling in a rocket ship around the solar system.  My preadolescent self found it interesting and entertaining. When I reread the story recently, it made me smile. Because of that tiny spark of joy, here I am writing this blog post.  I don't know why I never pursued writing further.
